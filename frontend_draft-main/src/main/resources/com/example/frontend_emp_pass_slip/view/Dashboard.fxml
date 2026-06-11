@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox styleClass="screen" spacing="10" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.frontend_emp_pass_slip.controller.DashboardController">
+    <padding><Insets top="15" right="14" bottom="15" left="14" xmlns="http://javafx.com/javafx/17"/></padding>
+
+    <HBox spacing="12">
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+            <Label text="8" styleClass="stat-number" />
+            <Label text="Total Employees" styleClass="muted-text" />
+        </VBox>
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS" style="-fx-border-color: #ff4b21;">
+            <Label text="2" styleClass="stat-number danger-text" />
+            <Label text="Active Pass Slips" styleClass="muted-text" />
+        </VBox>
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+            <Label text="5" styleClass="stat-number" />
+            <Label text="Today's Slips" styleClass="muted-text" />
+        </VBox>
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+            <Label text="6" styleClass="stat-number" />
+            <Label text="Total Records" styleClass="muted-text" />
+        </VBox>
+    </HBox>
+
+    <HBox spacing="10" prefHeight="218">
+        <VBox styleClass="table-panel" HBox.hgrow="ALWAYS" spacing="8" style="-fx-border-color: #ff4b21;">
+            <HBox styleClass="section-title">
+                <Label text="CURRENTLY OUT" style="-fx-font-weight: bold;" />
+                <Region HBox.hgrow="ALWAYS" />
+                <Label text="2" styleClass="badge" />
+            </HBox>
+            <VBox spacing="8" style="-fx-padding: 8 12;">
+                <Label text="Juan P. dela Cruz" style="-fx-font-weight: bold;" />
+                <Label text="IT - Out 10:00 - 13h 48m" styleClass="muted-text" />
+                <Separator />
+                <Label text="Eduardo G. Flores" style="-fx-font-weight: bold;" />
+                <Label text="Procurement - Out 09:30 - 14h 18m" styleClass="muted-text" />
+            </VBox>
+        </VBox>
+
+        <VBox styleClass="table-panel" HBox.hgrow="ALWAYS" spacing="8">
+            <Label text="RECENT ACTIVITY" styleClass="section-title" maxWidth="Infinity" />
+            <VBox spacing="8" style="-fx-padding: 8 12;">
+                <Label text="Maria C. Santos" style="-fx-font-weight: bold;" />
+                <Label text="08:00 - 09:45 - 1h 45m" styleClass="muted-text" />
+                <Separator />
+                <Label text="Ana B. Reyes" style="-fx-font-weight: bold;" />
+                <Label text="07:30 - 09:00 - 1h 30m" styleClass="muted-text" />
+                <Separator />
+                <Label text="Patricia A. Gomez" style="-fx-font-weight: bold;" />
+                <Label text="07:00 - 10:30 - 3h 30m" styleClass="muted-text" />
+                <Separator />
+                <Label text="Carlo M. Mendoza" style="-fx-font-weight: bold;" />
+                <Label text="13:00 - 17:00 - 4h" styleClass="muted-text" />
+            </VBox>
+        </VBox>
+    </HBox>
+
+    <VBox styleClass="table-panel">
+        <Label text="QUICK STATS - TODAY" styleClass="section-title" maxWidth="Infinity" />
+        <HBox>
+            <VBox alignment="CENTER" HBox.hgrow="ALWAYS" style="-fx-padding: 10;"><Label text="3" styleClass="stat-number" /><Label text="Official Business" styleClass="muted-text" /></VBox>
+            <VBox alignment="CENTER" HBox.hgrow="ALWAYS" style="-fx-padding: 10;"><Label text="2" styleClass="stat-number" /><Label text="Personal" styleClass="muted-text" /></VBox>
+            <VBox alignment="CENTER" HBox.hgrow="ALWAYS" style="-fx-padding: 10;"><Label text="3" styleClass="stat-number" /><Label text="Returned" styleClass="muted-text" /></VBox>
+            <VBox alignment="CENTER" HBox.hgrow="ALWAYS" style="-fx-padding: 10;"><Label text="2" styleClass="stat-number danger-text" /><Label text="Still Out" styleClass="muted-text" /></VBox>
+        </HBox>
+    </VBox>
+</VBox>
