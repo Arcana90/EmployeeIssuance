@@ -1,0 +1,18 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA — user-specific files (NOT committed; project config in .idea/ IS committed)
+.idea/shelf/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/caches/
+.idea/modules/
+*.iws
+*.iml
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
